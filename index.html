@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioStore Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="simulator-container">
+      <header class="simulator-header">
+        <h1><center>BIOSTORE SIMULATOR</center></h1>
+        <p><center>Digital to Biological Data Encoding</center></p>
+      </header>
+
+      <main>
+        <section class="card section-encode">
+          <h2><center>1. Enter Your Message</center></h2>
+          <div class="input-group">
+            <input
+              type="text"
+              id="message-input"
+              value="Hello Hyderbaad"
+              placeholder="Enter your message"
+              class="main-input"
+            />
+            <button id="encode-btn" class="btn btn-primary">
+              Encode to DNA
+            </button>
+          </div>
+        </section>
+
+        <section class="card section-visualization">
+          <h2><center>2. DNA Sequence & Storage Visualization</center></h2>
+          <div class="viz-columns">
+            <div class="viz-column column-left">
+              <h3><center>Raw DNA Sequence</center></h3>
+              <textarea
+                id="dna-sequence-output"
+                class="dna-sequence-box"
+                readOnly
+                rows="14"
+              >
+CAGA GAT CTGT GET GETC ACAA TTA AGCC TGGC
+AAGAN GAT CTGT CTA AGCC CACC CTA ICTA GTAC
+EACAN TCTA CTAC CTA AGCC TCAG GTA SACE TGAC
+CCGAN CTGT CTAG GTCN CCTA TCTG ERELEECGRE TAD
+CCTAC CTAG GTAC CTA TCTA TCTAETCTAC TCTA TGAC
+AGA EGANECRK EDOVEER TGAC CTACTMIE AGT CNA
+TGAC TGLT...
+CAGA GAT CTGT GETC TCML EGCAARATEANATACD
+EETLECC EACAR GAT CTGT CTA EEACARACCAECRR
+AACRRETANR CTGT CTA TETARECCTA.IAOU AGCA.TEAR
+TGA ROACN TGAC GTA..GEAESCCTAETAIA TLD CAET
+NONGM TAAECGA CILUETCTACAEONREGETOIATER
+TRAC TGTUGT...
+              </textarea>
+              <p class="approx-size">Approx. 192 bits</p>
+            </div>
+
+            <div class="viz-column column-right">
+              <h3><center>3D Biological Data Storage</center></h3>
+              <div class="dna-3d-storage">
+                <div class="dna-visual-placeholder">
+                  <div class="dna-helix">🧬</div>
+                </div>
+              </div>
+              <div class="data-density">
+                <p>
+                  <strong>Data Density:</strong> 1.3 Zettabytes / cm³ (Est)
+                </p>
+                <p>1,000,000,000x Hard Drive</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card section-decode">
+          <h2>3. Retrieve Data</h2>
+          <button id="decode-btn" class="btn btn-secondary">
+            Decode & Retrieve Original Message
+          </button>
+          <div class="output-group">
+            <label for="decoded-message-output">Original Message:</label>
+            <input
+              id="decoded-message-output"
+              type="text"
+              readonly
+              placeholder="Decoded message will appear here"
+              class="main-output"
+            />
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
